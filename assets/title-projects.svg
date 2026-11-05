@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="36" viewBox="0 0 820 36">
+  <rect x="2" y="2" width="816" height="32" fill="#2B1B4F" stroke="#F7C948" stroke-width="2"/>
+  <text x="16" y="24" font-family="MS UI Gothic, Courier New, monospace" font-size="16" fill="#F7C948">&#128193; Projects</text>
+  <g font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#2B1B4F" text-anchor="middle">
+    <rect x="726" y="7" width="22" height="22" fill="#6DE0F6" stroke="#F7C948"/><text x="737" y="23">_</text>
+    <rect x="752" y="7" width="22" height="22" fill="#6DE0F6" stroke="#F7C948"/><text x="763" y="23">&#9633;</text>
+    <rect x="778" y="7" width="22" height="22" fill="#FF6FF2" stroke="#F7C948"/><text x="789" y="23">&#215;</text>
+  </g>
+</svg>

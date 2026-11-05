@@ -1,11 +1,11 @@
 <div align="center">
 
-<h1 align="center">Azreen</h1>
-
-<p align="center"><i>Applied AI Graduate, Data Engineer, developer exploring AI, software, data, and emerging technologies. Basically wherever this ADHD mind takes me it will be there.</i></p>
+<a href="https://the1azreen.neocities.org/">
+<img src="assets/header.svg" alt="Azreen: Applied AI Graduate, Data Engineer, developer exploring AI, software, data, and emerging technologies. Basically wherever this ADHD mind takes me it will be there." width="100%" />
+</a>
 
 <p align="center">
-<img src="https://visitor-badge.laobi.icu/badge?page_id=The1Azreen.The1Azreen&left_text=Visitors&left_color=gray&right_color=%230e75b6" alt="Visitors" />
+<img src="https://visitor-badge.laobi.icu/badge?page_id=The1Azreen.The1Azreen&left_text=Visitors&left_color=%232B1B4F&right_color=%23FF6FF2" alt="Visitors" />
 </p>
 
 <p align="center">
@@ -15,92 +15,119 @@
 </a>
 &nbsp;
 <a href="https://www.youtube.com/watch?v=P8IKdG1-IL0">
-<img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel" height="40" />
+<img src="https://img.shields.io/badge/YouTube-Channel-FF6FF2?style=for-the-badge&logo=youtube&logoColor=F7C948&labelColor=2B1B4F" alt="YouTube Channel" height="40" />
 </a>
 
 <br />
 
 <a href="https://www.linkedin.com/in/muhammad-azreen/">
-<img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="40" />
+<img src="https://img.shields.io/badge/LinkedIn-Profile-6DE0F6?style=for-the-badge&logo=linkedin&logoColor=F7C948&labelColor=2B1B4F" alt="LinkedIn" height="40" />
 </a>
 &nbsp;
-<a href="https://github.com/The1Azreen?tab=repositories">
-<img src="https://img.shields.io/badge/Coming%20Soon-Projects-555555?style=for-the-badge&logo=github&logoColor=white" alt="Coming Soon" height="40" />
-</a>
+<img src="https://img.shields.io/badge/Under%20Construction-Coming%20Soon-F7C948?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0Y3Qzk0OCIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEiIGQ9Ik0xMiAyIDEgMjFoMjJ6Ii8+PHBhdGggZmlsbD0iIzAwMCIgZD0iTTcgMTdoMTB2Mkg3ek0xMSA4aDJ2NmgtMnoiLz48L3N2Zz4=&labelColor=2B1B4F" alt="Under Construction: Coming Soon" height="40" />
 
 </p>
 
-## Projects
+<img src="assets/title-projects.svg" alt="Projects" width="100%" />
 
-| Project | Description | Link |
-| :--- | :--- | :--- |
-| **fpsprobe** | GPU-accelerated frame-rate, frame-time and HDR brightness analysis for captured gameplay video. Uses noise-adaptive duplicate detection for compressed captures, hardware decoding via FFmpeg, `wgpu` compute shaders, HDR scopes, and video/CSV/ProRes overlay exports. | [GitHub](https://github.com/The1Azreen/fpsprobe) |
-| **Anime Image Upscaling** | Deep learning project exploring anime image super-resolution and fine-tuning Real-ESRGAN models with adversarial training and decade-based image augmentation. | [GitHub](https://github.com/The1Azreen/Anime-Image-Upscaling-with-Fine-Tuned-Real-ESRGAN-M-ESRGAN-) |
-| **Singapore History LLM Chatbot** | Retrieval-augmented conversational AI project exploring how LLMs can be combined with curated historical sources to answer questions about Singapore's history. | [GitHub](https://github.com/The1Azreen/Singapore-History-Based-Trivia-Chatbot-) |
-| **cc3dsfs Revamped (Rust edition)** | Rust rewrite of Lorenzooone's cc3dsfs viewer for Loopy's 3DS and DS capture boards, porting the USB device code (FTDI D3XX/D2XX and WinUSB) and adding a Slint UI styled after the 3DS HOME Menu, live-preview layouts, 3D capture, low-latency audio and a Raspberry Pi kiosk mode. | [GitHub](https://github.com/The1Azreen/cc3dsfs-but-with-a-UI) |
-| **HDR Screenshot** | Windows app that captures screens, windows or regions in true HDR from FP16 scRGB data via Windows.Graphics.Capture, saves HDR PNG/JXR or tone-maps to SDR with proper curves, and includes an HDR viewer drawn through an FP16 swap chain. | [GitHub](https://github.com/The1Azreen/Just-Another-HDR-Screenshot-App) |
-| **3D Gaussian Splatting for Fire Investigation** | Research project exploring 3D Gaussian Splatting for robust near-real-time reconstruction of post-fire environments, supporting scalable scene reconstruction and investigation workflows. | [Project](https://github.com/The1Azreen) |
-| **Poll//Lag Tester** | Lightweight Windows tool that measures mouse, keyboard and controller polling rate and input-to-photon lag (via PresentMon) while you play, with a controller drift/circularity lab and a retro web dashboard you can open on a second screen or phone. | [GitHub](https://github.com/The1Azreen/polling-lag-tester-pc) |
-| **Bird Laser Targeter** | Computer vision and embedded AI project combining bird-call detection, YOLO-based object detection, Raspberry Pi hardware, and pan-tilt control for automated bird deterrence. | [GitHub](https://github.com/dragonstonehafiz/inf2009-project) |
-| **60fpsgif** | Turns short videos into smooth, high-frame-rate GIF, WebP, APNG or MP4 loops using RIFE AI frame interpolation (Vulkan GPU) with an FFmpeg fallback, optional AI background removal, and a desktop GUI. | [GitHub](https://github.com/The1Azreen/60fpsgif) |
-| **Robotic-Car** | Our project centers on developing an autonomous two-wheeled robot car powered by the Raspberry Pi Pico W as its primary microcontroller. The robot is designed to efficiently navigate predefined maps using advanced navigation algorithms. It features obstacle detection and avoidance capabilities, along with the ability to decode Barcode-39 standard barcodes. | [GitHub](https://github.com/The1Azreen/Robotic-Car) |
-| **Speech-Emotion-Recognition-using-Wav2Vec2** | Implements a Speech Emotion Recognition (SER) system using the Wav2Vec2 pre-trained model. The system analyzes speech audio and classifies it into four emotional categories: Neutral, Happy, Sad, and Angry. | [GitHub](https://github.com/The1Azreen/Speech-Emotion-Recognition-using-Wav2Vec2) |
-| **VR Museum** | Virtual reality museum experience built with Unity for HTC Vive, featuring interactive exhibits, teleportation, object interaction, audio guides, and customizable exhibit layouts. | [GitHub](https://github.com/The1Azreen/Vr-Museum-) |
-| **Pixelizer** | Converts images into crisp retro pixel art at any exact size, with classic palettes (PICO-8, Game Boy, Endesga 32 and more), dithering, outlines, optional U²-Net AI background removal, and a live-preview desktop app. | [GitHub](https://github.com/The1Azreen/pixelizer) |
-| **OpenCert Watermark Remover** | Desktop app that renders `.opencert` certificates with the issuer's own renderer and exports them to clean, full-resolution vector PDFs, stripping print-only watermarks and splitting tabs into separate pages. | [GitHub](https://github.com/The1Azreen/Opencert-Watermark-Remover) |
-| **Game//State** | Year-by-year dashboard of the video game industry covering layoffs, console hardware shipments, and physical vs digital sales, styled after my retro website. | [GitHub](https://github.com/The1Azreen/Video-Game-Visualization-of-2026) |
-| **JustAnotherDiscordRichPresenceApp** | Python desktop app with a tkinter GUI for setting custom Discord Rich Presence for video games, with game details loaded from an Excel/CSV or Google Sheets database, editable presence fields, and optional elapsed time. | [GitHub](https://github.com/The1Azreen/JustAnotherDiscordRichPresenceApp) |
-| **Morph 4K 3DS Presets** | Morph 4K upscaler presets that show a 3DS on a 4K TV with an LCD screen grid, matching Game Sack's RetroTINK 4K footage, fed by cc3dsfs over HDMI. | [GitHub](https://github.com/The1Azreen/morph4k-profile-test) |
-| **Resume LaTeX Editor** | Small local browser editor for drafting a resume and cover letter in LaTeX with live `pdflatex` PDF preview, keeping personal files out of Git. | [GitHub](https://github.com/The1Azreen/resume-generator) |
-| **cc3dsfs Pi400 Kiosk** | Setup script that compiles cc3dsfs on a Raspberry Pi 400/4/5 and configures it as an auto-restarting fullscreen kiosk for 3DS/DS capture. | [GitHub](https://github.com/The1Azreen/cc3dsfs-pi400-kiosk) |
+| Project | What it does |
+| :--- | :--- |
+| [**fpsprobe**](https://github.com/The1Azreen/fpsprobe) | GPU-accelerated frame-rate, frame-time and HDR brightness analysis for gameplay captures (`wgpu`, FFmpeg). |
+| [**cc3dsfs Revamped (Rust)**](https://github.com/The1Azreen/cc3dsfs-but-with-a-UI) | Rust rewrite of the 3DS/DS capture viewer with a HOME Menu-style Slint UI, 3D capture and low-latency audio. |
+| [**HDR Screenshot**](https://github.com/The1Azreen/Just-Another-HDR-Screenshot-App) | Captures true HDR screenshots on Windows, saves HDR PNG/JXR or tone-maps to SDR, with a built-in HDR viewer. |
+| [**Anime Image Upscaling**](https://github.com/The1Azreen/Anime-Image-Upscaling-with-Fine-Tuned-Real-ESRGAN-M-ESRGAN-) | Fine-tunes Real-ESRGAN for anime super-resolution with adversarial training and decade-based augmentation. |
+| [**Singapore History LLM Chatbot**](https://github.com/The1Azreen/Singapore-History-Based-Trivia-Chatbot-) | RAG chatbot that answers Singapore history questions from curated historical sources. |
+| [**3D Gaussian Splatting for Fire Investigation**](https://github.com/The1Azreen) | Research on near-real-time 3DGS reconstruction of post-fire scenes for investigators. |
 
-## Technologies, Languages and Frameworks
+<details>
+<summary><b>&#9654; AI &amp; Research (3 more)</b></summary>
+<br />
+
+| Project | What it does |
+| :--- | :--- |
+| [**Bird Laser Targeter**](https://github.com/dragonstonehafiz/inf2009-project) | Bird-call detection + YOLO on a Raspberry Pi driving a pan-tilt deterrent. |
+| [**Speech Emotion Recognition**](https://github.com/The1Azreen/Speech-Emotion-Recognition-using-Wav2Vec2) | Wav2Vec2 classifier for neutral, happy, sad and angry speech. |
+| [**60fpsgif**](https://github.com/The1Azreen/60fpsgif) | RIFE AI frame interpolation to turn short clips into smooth high-FPS GIF/WebP/APNG/MP4 loops. |
+
+</details>
+
+<details>
+<summary><b>&#9654; Tools &amp; Apps (7 more)</b></summary>
+<br />
+
+| Project | What it does |
+| :--- | :--- |
+| [**Poll//Lag Tester**](https://github.com/The1Azreen/polling-lag-tester-pc) | Measures input polling rate and input-to-photon lag, with a controller drift lab and retro web dashboard. |
+| [**Pixelizer**](https://github.com/The1Azreen/pixelizer) | Converts images to pixel art with classic palettes, dithering and AI background removal. |
+| [**Game//State**](https://github.com/The1Azreen/Video-Game-Visualization-of-2026) | Dashboard of game industry layoffs, hardware shipments and physical vs digital sales. |
+| [**OpenCert Watermark Remover**](https://github.com/The1Azreen/Opencert-Watermark-Remover) | Exports `.opencert` certificates to clean, full-resolution vector PDFs. |
+| [**Discord Rich Presence App**](https://github.com/The1Azreen/JustAnotherDiscordRichPresenceApp) | tkinter GUI for custom game Rich Presence, fed from Excel/CSV or Google Sheets. |
+| [**Resume LaTeX Editor**](https://github.com/The1Azreen/resume-generator) | Local browser editor for LaTeX resumes and cover letters with live PDF preview. |
+| [**VR Museum**](https://github.com/The1Azreen/Vr-Museum-) | Unity VR museum for HTC Vive with interactive exhibits and audio guides. |
+
+</details>
+
+<details>
+<summary><b>&#9654; Hardware &amp; Retro (3 more)</b></summary>
+<br />
+
+| Project | What it does |
+| :--- | :--- |
+| [**Robotic-Car**](https://github.com/The1Azreen/Robotic-Car) | Autonomous Pico W robot car with map navigation, obstacle avoidance and Barcode-39 decoding. |
+| [**Morph 4K 3DS Presets**](https://github.com/The1Azreen/morph4k-profile-test) | Morph 4K presets that show a 3DS on a 4K TV with an LCD screen grid. |
+| [**cc3dsfs Pi400 Kiosk**](https://github.com/The1Azreen/cc3dsfs-pi400-kiosk) | Turns a Raspberry Pi 400/4/5 into a fullscreen 3DS/DS capture kiosk. |
+
+</details>
+
+<br />
+
+<img src="assets/title-tech.svg" alt="Technologies, Languages and Frameworks" width="100%" />
 
 ### Languages
 
-[![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)](https://en.cppreference.com/w/c)
-[![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
-[![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
-[![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)](https://www.java.com/)
-[![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white)](https://www.r-project.org/)
-[![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![Python](https://img.shields.io/badge/-Python-3C2E7B?style=flat-square&logo=python&logoColor=F7C948)](https://www.python.org/)
+[![C](https://img.shields.io/badge/-C-3C2E7B?style=flat-square&logo=c&logoColor=F7C948)](https://en.cppreference.com/w/c)
+[![C++](https://img.shields.io/badge/-C++-3C2E7B?style=flat-square&logo=c%2B%2B&logoColor=F7C948)](https://isocpp.org/)
+[![C#](https://img.shields.io/badge/-C%23-3C2E7B?style=flat-square&logo=csharp&logoColor=F7C948)](https://learn.microsoft.com/dotnet/csharp/)
+[![Rust](https://img.shields.io/badge/-Rust-3C2E7B?style=flat-square&logo=rust&logoColor=F7C948)](https://www.rust-lang.org/)
+[![Java](https://img.shields.io/badge/-Java-3C2E7B?style=flat-square&logo=java&logoColor=F7C948)](https://www.java.com/)
+[![R](https://img.shields.io/badge/-R-3C2E7B?style=flat-square&logo=r&logoColor=F7C948)](https://www.r-project.org/)
+[![SQL](https://img.shields.io/badge/-SQL-3C2E7B?style=flat-square&logo=mysql&logoColor=F7C948)](https://www.mysql.com/)
 
 ### AI & Machine Learning
 
-[![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
-[![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=flat-square&logo=openai&logoColor=white)](https://openai.com/)
-[![LLMs](https://img.shields.io/badge/-LLMs-FF6F00?style=flat-square)](https://en.wikipedia.org/wiki/Large_language_model)
-[![RAG](https://img.shields.io/badge/-RAG-FF6F00?style=flat-square)](https://en.wikipedia.org/wiki/Retrieval-augmented_generation)
-[![Computer Vision](https://img.shields.io/badge/-Computer%20Vision-FF6F00?style=flat-square)](https://en.wikipedia.org/wiki/Computer_vision)
-[![Deep Learning](https://img.shields.io/badge/-Deep%20Learning-FF6F00?style=flat-square)](https://en.wikipedia.org/wiki/Deep_learning)
-[![3D Reconstruction](https://img.shields.io/badge/-3D%20Reconstruction-FF6F00?style=flat-square)](https://en.wikipedia.org/wiki/3D_reconstruction)
+[![PyTorch](https://img.shields.io/badge/-PyTorch-3C2E7B?style=flat-square&logo=pytorch&logoColor=F7C948)](https://pytorch.org/)
+[![TensorFlow](https://img.shields.io/badge/-TensorFlow-3C2E7B?style=flat-square&logo=tensorflow&logoColor=F7C948)](https://www.tensorflow.org/)
+[![OpenAI](https://img.shields.io/badge/-OpenAI-3C2E7B?style=flat-square&logo=openai&logoColor=F7C948)](https://openai.com/)
+[![LLMs](https://img.shields.io/badge/-LLMs-FF6FF2?style=flat-square)](https://en.wikipedia.org/wiki/Large_language_model)
+[![RAG](https://img.shields.io/badge/-RAG-FF6FF2?style=flat-square)](https://en.wikipedia.org/wiki/Retrieval-augmented_generation)
+[![Computer Vision](https://img.shields.io/badge/-Computer%20Vision-FF6FF2?style=flat-square)](https://en.wikipedia.org/wiki/Computer_vision)
+[![Deep Learning](https://img.shields.io/badge/-Deep%20Learning-FF6FF2?style=flat-square)](https://en.wikipedia.org/wiki/Deep_learning)
+[![3D Reconstruction](https://img.shields.io/badge/-3D%20Reconstruction-FF6FF2?style=flat-square)](https://en.wikipedia.org/wiki/3D_reconstruction)
 
 ### Data & Backend
 
-[![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org/)
-[![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white)](https://matplotlib.org/)
-[![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![REST APIs](https://img.shields.io/badge/-REST%20APIs-005571?style=flat-square)](https://en.wikipedia.org/wiki/REST)
+[![Pandas](https://img.shields.io/badge/-Pandas-3C2E7B?style=flat-square&logo=pandas&logoColor=F7C948)](https://pandas.pydata.org/)
+[![NumPy](https://img.shields.io/badge/-NumPy-3C2E7B?style=flat-square&logo=numpy&logoColor=F7C948)](https://numpy.org/)
+[![Matplotlib](https://img.shields.io/badge/-Matplotlib-3C2E7B?style=flat-square&logo=matplotlib&logoColor=F7C948)](https://matplotlib.org/)
+[![Streamlit](https://img.shields.io/badge/-Streamlit-3C2E7B?style=flat-square&logo=streamlit&logoColor=F7C948)](https://streamlit.io/)
+[![FastAPI](https://img.shields.io/badge/-FastAPI-3C2E7B?style=flat-square&logo=fastapi&logoColor=F7C948)](https://fastapi.tiangolo.com/)
+[![REST APIs](https://img.shields.io/badge/-REST%20APIs-6DE0F6?style=flat-square)](https://en.wikipedia.org/wiki/REST)
 
 ### Data Engineering & Cloud
 
-[![Apache Spark](https://img.shields.io/badge/-Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)](https://spark.apache.org/)
-[![Hadoop](https://img.shields.io/badge/-Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)](https://hadoop.apache.org/)
-[![Microsoft Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
-[![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)](https://aws.amazon.com/)
-[![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
+[![Apache Spark](https://img.shields.io/badge/-Apache%20Spark-3C2E7B?style=flat-square&logo=apachespark&logoColor=F7C948)](https://spark.apache.org/)
+[![Hadoop](https://img.shields.io/badge/-Hadoop-3C2E7B?style=flat-square&logo=apachehadoop&logoColor=F7C948)](https://hadoop.apache.org/)
+[![Microsoft Azure](https://img.shields.io/badge/-Azure-3C2E7B?style=flat-square&logo=microsoftazure&logoColor=F7C948)](https://azure.microsoft.com/)
+[![AWS](https://img.shields.io/badge/-AWS-3C2E7B?style=flat-square&logo=amazonaws&logoColor=F7C948)](https://aws.amazon.com/)
+[![Docker](https://img.shields.io/badge/-Docker-3C2E7B?style=flat-square&logo=docker&logoColor=F7C948)](https://www.docker.com/)
 
 ### Development & Tools
 
-[![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/The1Azreen)
-[![Unity](https://img.shields.io/badge/-Unity-000000?style=flat-square&logo=unity&logoColor=white)](https://unity.com/)
-[![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.linux.org/)
-[![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
+[![Git](https://img.shields.io/badge/-Git-3C2E7B?style=flat-square&logo=git&logoColor=F7C948)](https://git-scm.com/)
+[![GitHub](https://img.shields.io/badge/-GitHub-3C2E7B?style=flat-square&logo=github&logoColor=F7C948)](https://github.com/The1Azreen)
+[![Unity](https://img.shields.io/badge/-Unity-3C2E7B?style=flat-square&logo=unity&logoColor=F7C948)](https://unity.com/)
+[![Linux](https://img.shields.io/badge/-Linux-3C2E7B?style=flat-square&logo=linux&logoColor=F7C948)](https://www.linux.org/)
+[![VS Code](https://img.shields.io/badge/-VS%20Code-3C2E7B?style=flat-square&logo=visualstudiocode&logoColor=F7C948)](https://code.visualstudio.com/)
 
 </div>
