@@ -52,7 +52,7 @@
 </details>
 
 <details>
-<summary><b>&#9654; Tools &amp; Apps (7 more)</b></summary>
+<summary><b>&#9654; Tools &amp; Apps (9 more)</b></summary>
 <br />
 
 | Project | What it does |
@@ -60,6 +60,8 @@
 | [**Poll//Lag Tester**](https://github.com/The1Azreen/polling-lag-tester-pc) | Measures input polling rate and input-to-photon lag, with a controller drift lab and retro web dashboard. |
 | [**Pixelizer**](https://github.com/The1Azreen/pixelizer) | Converts images to pixel art with classic palettes, dithering and AI background removal. |
 | [**Game//State**](https://github.com/The1Azreen/Video-Game-Visualization-of-2026) | Dashboard of game industry layoffs, hardware shipments and physical vs digital sales. |
+| [**SG Population Density Map**](https://github.com/The1Azreen/Visualization-of-Choropleth-Map-of-Resident-Population-Density-in-Singapore-Redux) | Static Leaflet choropleth of Singapore resident density by planning area, age group and year (2000–2026). |
+| [**Office to PDF Uncompressed**](https://github.com/The1Azreen/Office-to-pdf-uncompressed) | Exports Word, PowerPoint and Excel to PDF while restoring every picture at its original, uncompressed quality. |
 | [**OpenCert Watermark Remover**](https://github.com/The1Azreen/Opencert-Watermark-Remover) | Exports `.opencert` certificates to clean, full-resolution vector PDFs. |
 | [**Discord Rich Presence App**](https://github.com/The1Azreen/JustAnotherDiscordRichPresenceApp) | tkinter GUI for custom game Rich Presence, fed from Excel/CSV or Google Sheets. |
 | [**Resume LaTeX Editor**](https://github.com/The1Azreen/resume-generator) | Local browser editor for LaTeX resumes and cover letters with live PDF preview. |
