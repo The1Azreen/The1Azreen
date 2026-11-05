@@ -52,11 +52,12 @@
 </details>
 
 <details>
-<summary><b>&#9654; Tools &amp; Apps (9 more)</b></summary>
+<summary><b>&#9654; Tools &amp; Apps (10 more)</b></summary>
 <br />
 
 | Project | What it does |
 | :--- | :--- |
+| [**JAMP (Just Another Music Player)**](https://github.com/The1Azreen/Just-Another-Music-Player) | Lightweight Rust music player with animated skins (CD, vinyl, tape, amp), synced lyrics, auto cover art and a spectrum analyser. |
 | [**Poll//Lag Tester**](https://github.com/The1Azreen/polling-lag-tester-pc) | Measures input polling rate and input-to-photon lag, with a controller drift lab and retro web dashboard. |
 | [**Pixelizer**](https://github.com/The1Azreen/pixelizer) | Converts images to pixel art with classic palettes, dithering and AI background removal. |
 | [**Game//State**](https://github.com/The1Azreen/Video-Game-Visualization-of-2026) | Dashboard of game industry layoffs, hardware shipments and physical vs digital sales. |
