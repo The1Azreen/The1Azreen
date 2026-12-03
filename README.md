@@ -33,6 +33,8 @@
 | Project | What it does |
 | :--- | :--- |
 | [**fpsprobe**](https://github.com/The1Azreen/fpsprobe) | GPU-accelerated frame-rate, frame-time and HDR brightness analysis for gameplay captures (`wgpu`, FFmpeg). |
+| [**display-probe**](https://github.com/The1Azreen/display-probe) | Rust GPU video player and capture-card viewer with real-time upscaling, GPU-encoded recording and HDR-aware display. |
+| [**Recap**](https://github.com/The1Azreen/Recap) | Native Rust app that turns YouTube links, audio or video into timestamped transcripts and structured summaries, with GPU Whisper via Vulkan. |
 | [**cc3dsfs Revamped (Rust)**](https://github.com/The1Azreen/cc3dsfs-but-with-a-UI) | Rust rewrite of the 3DS/DS capture viewer with a HOME Menu-style Slint UI, 3D capture and low-latency audio. |
 | [**HDR Screenshot**](https://github.com/The1Azreen/Just-Another-HDR-Screenshot-App) | Captures true HDR screenshots on Windows, saves HDR PNG/JXR or tone-maps to SDR, with a built-in HDR viewer. |
 | [**Anime Image Upscaling**](https://github.com/The1Azreen/Anime-Image-Upscaling-with-Fine-Tuned-Real-ESRGAN-M-ESRGAN-) | Fine-tunes Real-ESRGAN for anime super-resolution with adversarial training and decade-based augmentation. |
@@ -52,11 +54,15 @@
 </details>
 
 <details>
-<summary><b>&#9654; Tools &amp; Apps (10 more)</b></summary>
+<summary><b>&#9654; Tools &amp; Apps (14 more)</b></summary>
 <br />
 
 | Project | What it does |
 | :--- | :--- |
+| [**JAGT (Just Another Guide Tracker)**](https://github.com/The1Azreen/Video-Game-Guide-Tracker) | Rust desktop app that remembers your place in game guides: YouTube timestamps, sheet rows and page positions. |
+| [**Collection Tracker**](https://github.com/The1Azreen/Collection-Tracker-) | Tauri shelf app for books, vinyl, CDs, games and Blu-rays, with barcode lookup and cover art search. |
+| [**Wishlist Tracker**](https://github.com/The1Azreen/Wishlist-Tracker) | Collection wishlist synced with Google Sheets, tracking release dates, preorders, prices and print status. |
+| [**日本語 Tracker**](https://github.com/The1Azreen/Foreign-Language-Study-Tracker) | Local Japanese study tracker with live Anki stats, immersion logging and a roadmap to JLPT N1. |
 | [**JAMP (Just Another Music Player)**](https://github.com/The1Azreen/Just-Another-Music-Player) | Lightweight Rust music player with animated skins (CD, vinyl, tape, amp), synced lyrics, auto cover art and a spectrum analyser. |
 | [**Poll//Lag Tester**](https://github.com/The1Azreen/polling-lag-tester-pc) | Measures input polling rate and input-to-photon lag, with a controller drift lab and retro web dashboard. |
 | [**Pixelizer**](https://github.com/The1Azreen/pixelizer) | Converts images to pixel art with classic palettes, dithering and AI background removal. |
